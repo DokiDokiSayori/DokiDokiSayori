@@ -1,5 +1,9 @@
 ## ⋆. 𐙚˚࿔ Welcome! 𝜗𝜚˚⋆
-
+   ⤷ ゛ᯓᡣ𐭩 DLSU ༘⋆ 18 ˎˊ˗
+    ༄.° I study C language (˶>⩊<˶)
+    ༄.° Everything here are my projects!
+        ⟢ School Projects [ ], ⟢ Personal Projects [ ]
+   ────۶ৎ────────۶ৎ────────۶ৎ────────۶ৎ────────۶ৎ────────۶ৎ
 <!--
 **DokiDokiSayori/DokiDokiSayori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
