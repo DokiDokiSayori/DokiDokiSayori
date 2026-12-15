@@ -1,6 +1,6 @@
 ## ⋆. 𐙚˚࿔ Welcome! 𝜗𝜚˚⋆
   - ⤷ ゛ᯓᡣ𐭩 DLSU ༘⋆ 18 ˎˊ˗
-  -  ༄.° I study C language (˶>⩊<˶)
+  -  ༄.° I study C, HTML, Python,  language (˶>⩊<˶)
   -  ༄.° Everything here are my projects!
   -   ⟢ School Projects [ ], ⟢ Personal Projects [ ]
 
